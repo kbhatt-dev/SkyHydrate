@@ -1,0 +1,18 @@
+{
+  "artifact": "Windows installer build project",
+  "compiled_windows_exe_included": false,
+  "source_tests_passed": 41,
+  "python_syntax_checked": true,
+  "qml_lint": "completed with context-property/delegate warnings",
+  "packaging_inputs_checked": true,
+  "windows_build_completed": false,
+  "packaged_smoke_executed": false,
+  "windows_install_startup_uninstall_verified": false,
+  "next_step": "Run BUILD_INSTALLER.bat on Windows x64 with Python 3.12 and Inno Setup installed.",
+  "fixes": [
+    "Concrete QQuickWindow frame capture",
+    "Explicit Qt assetimporters binary collection",
+    "Source and packaged smoke diagnostics"
+  ],
+  "prior_user_report": "Previous EXE compilation succeeded on Windows, but packaged model/capture checks failed; installer was not compiled."
+}

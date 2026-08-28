@@ -1,3 +1,13 @@
 /.venv
 /__pycache__
 /source/.venv
+/SkyHydrate_V2_2_Installer/.build-venv
+/SkyHydrate_V2_2_Installer/build
+/SkyHydrate_V2_2_Installer/dist
+/SkyHydrate_V2_2_Installer/__pycache__
+/SkyHydrate_V2_2_Installer/installer-output
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+build-log.txt
